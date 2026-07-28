@@ -1,96 +1,236 @@
-<!-- ===================== HEADER ANIMADO ===================== -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=150&section=header&text=Victor%20Hugo%20Valim%20Napier&fontColor=ffffff&fontSize=40&animation=fadeIn&fontAlignY=35&desc=Desenvolvedor%20Front-End%20%7C%20Engenharia%20de%20Software&descColor=cccccc&descAlignY=55&descSize=20"/>
+<!-- ===================== HEADER ===================== -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=170&section=header&text=Victor%20Hugo%20Valim%20Napier&fontColor=ffffff&fontSize=42&animation=fadeIn&fontAlignY=35&desc=Founder%20of%20NDev%20Studio%20•%20Full%20Stack%20Developer%20•%20Building%20Digital%20Products&descColor=58A6FF&descAlignY=58&descSize=18"/>
 
 <br>
 
-<!-- ===================== ANIMAÇÃO TYPEWRITER ===================== -->
+<!-- ===================== TYPING ===================== -->
+
 <div align="center">
-  <a href="https://github.com/napierx7">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Criando+interfaces+modernas+e+funcionais;Focado+na+experi%C3%AAncia+do+usu%C3%A1rio;Evoluindo+para+Full+Stack+e+Cloud+(Azure)" alt="Typing SVG" />
-  </a>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=900&lines=Building+Digital+Products.;Founder+of+NDev+Studio.;Creating+SaaS%2C+Automations+and+High-Converting+Websites.;Turning+Ideas+Into+Real+Business+Solutions."/>
+
 </div>
 
-<br>
+---
 
-<!-- ===================== SOBRE ===================== -->
-### 👨‍💻 Sobre mim
+# 👋 Hello, I'm Victor
 
-Sou estudante de **Engenharia de Software** na Universidade Católica de Brasília (UCB) e atuo como **Desenvolvedor Web Freelancer**. Meu foco atual é no desenvolvimento **Front-End** e em soluções **Cloud Computing (Azure)**.
+Software Engineering student at **Universidade Católica de Brasília (UCB)** and Founder of **NDev Studio**.
 
-Tenho experiência na criação de **landing pages e sites institucionais de alta conversão**, unindo **design limpo**, **boa usabilidade (UX/UI)** e **código bem estruturado**. Venho implementando integrações complexas, como captação de leads via **Kommo CRM** e automações com **WhatsApp** para negócios reais.
+I build modern digital products focused on solving real business problems.
 
-Além disso, estou me preparando para a certificação **Microsoft Azure Fundamentals (AZ-900)**, focando em IaaS, PaaS, SaaS, ARM e governança em nuvem.
+Instead of simply creating websites, my goal is to develop platforms, automations and systems that generate value, optimize processes and increase business results.
 
-<br>
+Today my work combines:
 
-<!-- ===================== STATS ===================== -->
+- 🌐 High-converting websites
+- 🚀 SaaS Development
+- ⚡ Business Automation
+- ☁ Cloud Computing (Azure)
+- 📊 CRM Integrations
+- 🤖 AI Workflows
+- 🎯 UX/UI Design
+- 📈 Performance & Conversion Optimization
+
+I believe technology should be beautiful, fast, intuitive and, above all, profitable.
+
+---
+
+# 🚀 About NDev Studio
+
+NDev Studio is my software company focused on developing premium digital solutions for businesses.
+
+Our mission is simple:
+
+> Build digital experiences that help companies sell more, automate processes and grow.
+
+Current services:
+
+- Premium Websites
+- Landing Pages
+- Business Automation
+- CRM Integrations
+- AI Solutions
+- Custom Systems
+- SaaS Development
+
+---
+
+# 💼 Featured Projects
+
+## 🚗 AutoAgenda
+
+Scheduling platform developed for vehicle inspection companies.
+
+### Features
+
+- Multi-company architecture
+- User authentication
+- Permission levels
+- Smart Scheduling
+- License Plate Lookup
+- RENAVAM Integration
+- Address Autofill (CEP)
+- Appointment History
+- Responsive Interface
+
+**Tech Stack**
+
+Supabase • JavaScript • Netlify • PostgreSQL
+
+---
+
+## 🏢 FVS Consórcios
+
+Institutional website focused on lead generation and conversion.
+
+### Highlights
+
+- Kommo CRM Integration
+- WhatsApp Automation
+- Netlify Functions
+- UTM Tracking
+- Responsive Design
+- Conversion-Oriented UX
+
+---
+
+## ❤️ Love's Memories
+
+Personalized digital gifting platform.
+
+### Features
+
+- Responsive Pages
+- Personalized Layouts
+- Mercado Pago
+- Supabase
+- Dynamic Data
+- Modern UI
+
+---
+
+# ⚡ Currently Building
+
+- 🚀 AutoAgenda SaaS
+- 🏢 NDev Studio
+- 🤖 AI Agents
+- ☁ Azure Projects
+- 📈 Automation Workflows
+
+---
+
+# 🛠 Tech Stack
+
+## Front-End
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,next"/>
+
+</p>
+
+---
+
+## Back-End
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=nodejs,supabase,postgres"/>
+
+</p>
+
+---
+
+## Cloud
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=azure"/>
+
+</p>
+
+---
+
+## Tools
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,netlify"/>
+
+</p>
+
+---
+
+## Currently Learning
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=java,python,php,swift"/>
+
+</p>
+
+---
+
+# 📊 GitHub Analytics
+
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=napierx7&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=napierx7&layout=compact&theme=dark&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=napierx7&show_icons=true&theme=github_dark&hide_border=true"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=napierx7&layout=compact&theme=github_dark&hide_border=true"/>
+
+</div>
+
+---
+
+# 📈 Activity Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=NapierX7&theme=github-compact&hide_border=true"/>
+
+</div>
+
+---
+
+# 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=NapierX7&theme=algolia&margin-w=10&margin-h=10&no-frame=true"/>
+
+</div>
+
+---
+
+# 🌎 Connect With Me
+
+<p>
+
+<a href="https://www.linkedin.com/in/victorhvnapier/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:napier.vh7@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://www.instagram.com/7napier">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+<div align="center">
+
+### 💡 *"Technology is only valuable when it solves real problems."*
+
 </div>
 
 <br>
 
-<!-- ===================== EXPERIÊNCIA ===================== -->
-### 💼 Experiência & Projetos
-
-#### ⚡ **Desenvolvedor Web Freelancer (Atual)**
-Desenvolvimento de sites com foco em performance e conversão.
-
-- 🏢 **[FVS Consórcios](https://github.com/NapierX7/FvsConsorcios)** *(Projeto Real)*
-  - Landing page institucional de alta conversão.
-  - **Integração Backend:** Uso de **Netlify Functions** para consumir a API v4 do **Kommo CRM**.
-  - **Automação:** Captura automática de UTMs e envio de dados dinâmicos para o WhatsApp da equipe comercial.
-  
-- 💖 **[Love’s Memories](https://lovesmemories.netlify.app/)**
-  - Site de presentes digitais personalizados.
-  - Foco em design emocional, responsividade avançada e UX impecável.
-
-<br>
-
-<!-- ===================== HABILIDADES ===================== -->
-### 🛠️ Tech Stack & Habilidades
-
-**Front-End, Dados & Cloud (Azure)**
-<br>
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=html,css,js,supabase,azure" />
-</a>
-
-<br><br>
-
-**Estudando e evoluindo em**
-<br>
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=ts,react,github,java,python,c,php,swift" />
-</a>
-
-<br><br>
-
-**Ferramentas**
-<br>
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=vscode,windows,git" />
-</a>
-
-<br>
-
-<!-- ===================== CONTATO ===================== -->
-### 📬 Me Encontre
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/victorhvnapier/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
-  </a>
-  <a href="mailto:napier.vh7@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank" />
-  </a>
-  <a href="https://www.instagram.com/7napier" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank" />
-  </a>
-</div>
-
-<br>
-
-<!-- ===================== FOOTER ANIMADO ===================== -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=120&section=footer"/>
