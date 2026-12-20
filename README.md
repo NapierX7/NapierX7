@@ -185,14 +185,17 @@ Personalized digital gifting platform.
 
 ---
 
-# 📈 Activity Graph
+## Atividade
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=NapierX7&theme=github-compact&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=ObarbosaDev&theme=tokyonight&hide_border=true" alt="Sequência de contribuições" height="170" />
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/ObarbosaDev/ObarbosaDev/output/github-snake-dark.svg" alt="Contribuições" />
 
 </div>
-
 ---
 
 # 🏆 GitHub Trophies
