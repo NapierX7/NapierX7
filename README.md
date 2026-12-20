@@ -1,11 +1,11 @@
 <!-- ===================== HEADER ===================== -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=180&section=header&text=Victor%20Hugo%20Valim%20Napier&fontColor=ffffff&fontSize=42&animation=fadeIn&fontAlignY=35&desc=Software%20Engineering%20%7C%20Automation%20%26%20AI%20%7C%20Digital%20Solutions&descColor=58A6FF&descAlignY=58&descSize=17"/>
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=58A6FF&center=true&vCenter=true&width=850&lines=Software+Engineering+Student;Founder+of+NDev+Studio;Software+Quality+%26+Automation;Building+Solutions+for+Real-World+Problems;Exploring+AI%2C+Cloud+and+System+Integrations" alt="Typing animation"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:161B22&height=200&section=header&text=Victor%20Hugo%20Valim%20Napier&fontSize=40&fontColor=FFFFFF&fontAlignY=40"/>
 
+<h3>Software Engineering | Automation & AI | Digital Solutions</h3>
+
+</div>
 <br>
 
 <a href="https://www.linkedin.com/in/victorhvnapier/">
