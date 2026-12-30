@@ -1,384 +1,55 @@
-<!-- ===================== HEADER ===================== -->
-<div align="center">
+# Victor Hugo Valim Napier
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:161B22&height=200&section=header&text=Victor%20Hugo%20Valim%20Napier&fontSize=40&fontColor=FFFFFF&fontAlignY=40"/>
+**Software Engineering student · Software Quality & Homologation · Automation & Integrations**
 
-<h3>Software Engineering | Automation & AI | Digital Solutions</h3>
+Brasília, Brazil · Universidade Católica de Brasília (UCB) · Founder of NDev Studio (since Jan 2026)
 
-</div>
-<br>
+[LinkedIn](https://www.linkedin.com/in/victorhvnapier/) · [NDev Studio](https://ndevstudio.netlify.app/) · [Email](mailto:napier.vh7@gmail.com)
 
-<a href="https://www.linkedin.com/in/victorhvnapier/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:napier.vh7@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://ndevstudio.netlify.app/">
-<img src="https://img.shields.io/badge/NDev%20Studio-0D1117?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
+## About me
 
-<br><br>
+I build web applications and digital solutions with AI-assisted development and practical validation. My current goal is to strengthen programming fundamentals and grow into a technology professional focused on software quality, technical evaluation, process automation and business systems.
 
-![Profile Views](https://komarev.com/ghpvc/?username=NapierX7&color=58A6FF&style=flat-square&label=PROFILE+VIEWS)
-![Location](https://img.shields.io/badge/Brasília-Brazil-238636?style=flat-square)
-![Education](https://img.shields.io/badge/Software%20Engineering-UCB-58A6FF?style=flat-square)
+My professional experience in automotive inspection has helped me develop attention to detail, evidence-based analysis, technical reporting and procedural discipline.
 
-</div>
+## Featured work
 
----
+| Project | What it demonstrates | Technology |
+|---|---|---|
+| [AutoAgenda](https://github.com/NapierX7/Autoagenda) · [Application](https://autoagendagwm.netlify.app/) | Automotive scheduling, user roles, workflow states and integrations | React, JavaScript, Supabase, PostgreSQL |
+| [FVS Consórcios](https://github.com/NapierX7/FvsConsorcios) · [Website](https://fvsconsorcios.com.br/) | Real client website, consortium simulator, lead capture and Kommo CRM integration | HTML, CSS, JavaScript, REST APIs |
+| [NDev Studio](https://github.com/NapierX7/NdevStudio) · [Website](https://ndevstudio.netlify.app/) | Commercial website templates and independent web services | HTML, CSS, JavaScript |
+| [Love's Memories](https://github.com/NapierX7/MemorySite) · [Website](https://lovesmemories.netlify.app/) | Personalized digital gifting experience; exploration of payment and data integrations | HTML, CSS, JavaScript |
+| [GestCondo](https://github.com/NapierX7/GestCondo) | Condominium-management prototype; not a production claim | Next.js, TypeScript |
+| [Pé de Café](https://github.com/NapierX7/P-decaf-) | Responsive static website and deployment configuration | HTML, CSS, JavaScript |
 
-## 👨‍💻 About Me
+## Applied software quality study
 
-I'm **Victor Hugo Valim Napier**, a Software Engineering student at
-**Universidade Católica de Brasília (UCB)** and founder of **NDev Studio**.
+[AutoAgenda QA & homologation study](https://github.com/NapierX7/Autoagenda/tree/docs/qa-portfolio/qa) · [Review draft](https://github.com/NapierX7/Autoagenda/pull/1)
 
-My professional interests lie at the intersection of software development,
-business processes, automation, artificial intelligence and software quality.
+The AI-assisted study includes 16 passing isolated unit tests, 16 planned manual test cases, a documented formatting issue and a preliminary technical assessment. Integration, end-to-end testing and final homologation remain pending.
 
-I have hands-on experience building and deploying digital solutions for
-real-world business needs, including web applications, CRM integrations,
-scheduling platforms and digital products.
+## Professional focus
 
-My goal is to become a technically independent professional capable of
-understanding complex problems, evaluating technologies and developing
-reliable, scalable and efficient solutions.
+- Software quality: functional testing, defect reporting, test-case design and requirements validation.
+- Software homologation: technical evaluation, compatibility, licensing and documentation (currently learning).
+- Automation: APIs, CRM integrations, AI agents and process improvement.
+- Software engineering: web applications, databases and deployments.
 
-I believe that technology should not only work — it should create
-measurable value for the people and businesses that use it.
+## Technologies
 
----
+**Practical experience:** JavaScript · React · HTML · CSS · Supabase · PostgreSQL · REST APIs · Git/GitHub · Netlify · Vercel
 
-## 🎯 Professional Focus
+**Developing:** programming fundamentals · SQL · TypeScript · Python · Azure · test automation
 
-| Area | Focus |
-|:---|:---|
-| **Software Engineering** | Application development and software fundamentals |
-| **Automation & AI** | Intelligent agents, workflows and process optimization |
-| **Software Quality** | Functional testing, defect analysis and validation |
-| **Software Homologation** | Technical evaluation, compatibility and governance |
-| **System Integration** | REST APIs, databases, CRM and web services |
-| **Cloud Computing** | Microsoft Azure fundamentals and cloud architecture |
-| **Business Solutions** | Translating business needs into digital products |
+## Education and certification goals
 
----
+- **Software Engineering — UCB**, in progress.
+- **Microsoft Azure Fundamentals (AZ-900)** — preparing.
+- **ISTQB Certified Tester Foundation Level (CTFL 4.0)** — studying.
 
-## 🚀 NDev Studio
+## Open to opportunities
 
-<a href="https://ndevstudio.netlify.app/">
-<img src="https://img.shields.io/badge/Founder-NDev%20Studio-58A6FF?style=for-the-badge"/>
-</a>
+Junior roles in software quality, software homologation, systems analysis, automation, integrations and development. Open to continued learning and collaboration.
 
-NDev Studio is my independent technology initiative focused on developing
-digital solutions for businesses.
-
-Through NDev Studio, I've gained practical experience working with
-real clients, identifying business requirements, developing applications,
-integrating technologies and delivering digital products.
-
-### Main activities
-
-- Custom web applications
-- Business process automation
-- CRM and API integrations
-- SaaS development and prototyping
-- Institutional websites and landing pages
-- Application testing and validation
-- Technical support and continuous improvement
-
-> Turning real-world problems into practical digital solutions.
-
----
-
-## 💼 Featured Projects
-
-### 🚗 AutoAgenda
-
-<a href="https://autoagendagwm.netlify.app/">
-<img src="https://img.shields.io/badge/Application-View%20Project-238636?style=flat-square"/>
-</a>
-
-A scheduling and operational management platform designed for
-automotive inspection companies.
-
-The project originated from a real operational problem identified
-during my professional experience in the automotive industry.
-
-**Key features:**
-
-- Multi-company architecture
-- User authentication and permission levels
-- Appointment management
-- Vehicle data lookup
-- Address autofill
-- Appointment history
-- Responsive interfaces
-
-**Practical experience:**
-
-- Business process analysis
-- Requirements identification
-- Database integration
-- Application validation
-- User feedback and continuous improvement
-
-**Technologies**
-
-<p>
-<img src="https://skillicons.dev/icons?i=js,supabase,postgres,netlify"/>
-</p>
-
----
-
-### 🏢 FVS Consórcios
-
-<a href="https://fvsconsorcios.com.br/">
-<img src="https://img.shields.io/badge/Production-View%20Website-238636?style=flat-square"/>
-</a>
-
-Institutional website developed for a real business, focused on
-lead generation, customer acquisition and commercial automation.
-
-**Key features:**
-
-- Custom consortium simulator
-- Kommo CRM API integration
-- Automated lead submission
-- Serverless functions
-- Marketing and UTM tracking
-- WhatsApp integration
-- Responsive interface
-
-**Practical experience:**
-
-- REST API integration
-- Serverless development
-- Business workflow automation
-- Functional validation
-- Production deployment
-
-**Technologies**
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,netlify"/>
-</p>
-
----
-
-### ❤️ Love's Memories
-
-<a href="https://lovesmemories.netlify.app/">
-<img src="https://img.shields.io/badge/Application-View%20Project-238636?style=flat-square"/>
-</a>
-
-A digital gifting platform designed to create personalized online
-experiences for couples and families.
-
-**Project scope:**
-
-- Personalized digital pages
-- Dynamic content
-- Responsive interfaces
-- Database integration
-- Payment integration with Mercado Pago
-- Digital product development
-
-**Technologies**
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,supabase,netlify"/>
-</p>
-
----
-
-### 🔎 NDev Prospect
-
-A digital solution focused on supporting commercial prospecting,
-lead qualification and business opportunity identification.
-
-**Project objectives:**
-
-- Streamline commercial prospecting
-- Organize business information
-- Identify potential customers
-- Reduce repetitive operational tasks
-- Explore intelligent automation workflows
-
----
-
-## 🤖 Artificial Intelligence & Automation
-
-I explore artificial intelligence as a professional engineering tool,
-combining AI-assisted development with business automation and
-technical validation.
-
-### Areas of interest
-
-- AI-powered automation
-- Intelligent agents
-- Model Context Protocol (MCP)
-- AI-assisted software development
-- API orchestration
-- Workflow optimization
-- Human-in-the-loop validation
-
-My objective is to combine AI capabilities with strong technical
-fundamentals, maintaining responsibility for software quality,
-security and reliability.
-
----
-
-## 🛡️ Software Quality & Homologation
-
-I'm currently expanding my knowledge of software quality,
-technical evaluation and corporate technology governance.
-
-### Current learning areas
-
-- Functional and manual testing
-- Test cases and acceptance criteria
-- Defect identification and documentation
-- Software homologation processes
-- Technical feasibility analysis
-- Software licensing
-- Security and compliance fundamentals
-- Technical documentation and reporting
-- Process automation
-
-My previous professional experience in automotive inspection also
-contributed to developing attention to detail, procedural discipline,
-technical analysis and reporting skills.
-
----
-
-## 🛠️ Technologies & Tools
-
-### Web Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react"/>
-</p>
-
-### Databases & Integrations
-
-<p>
-<img src="https://skillicons.dev/icons?i=supabase,postgres,postman"/>
-</p>
-
-### Development & Deployment
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel,netlify"/>
-</p>
-
-### Currently Developing My Knowledge
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,ts,nodejs,next,azure,linux"/>
-</p>
-
-### Additional Areas
-
-![REST API](https://img.shields.io/badge/REST-API-009688?style=flat-square)
-![JSON](https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![Automation](https://img.shields.io/badge/Automation-58A6FF?style=flat-square)
-![AI Agents](https://img.shields.io/badge/AI%20Agents-7C3AED?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP-0D1117?style=flat-square)
-![Software Testing](https://img.shields.io/badge/Software%20Testing-238636?style=flat-square)
-
----
-
-## 🎓 Education & Certifications
-
-### Software Engineering
-
-**Universidade Católica de Brasília — UCB**
-
-Bachelor's degree — In progress
-
-### Certifications in Progress
-
-| Certification | Area | Status |
-|:---|:---|:---|
-| Microsoft Azure Fundamentals — AZ-900 | Cloud Computing | Preparing |
-| ISTQB CTFL 4.0 | Software Quality Assurance | Studying |
-
----
-
-## 📚 Current Learning Roadmap
-
-- [ ] Programming logic and software fundamentals
-- [ ] Advanced JavaScript and Python
-- [ ] REST APIs and system integrations
-- [ ] SQL and database architecture
-- [ ] Software testing and automation
-- [ ] Software homologation and governance
-- [ ] Microsoft Azure certification
-- [ ] ISTQB CTFL certification
-- [ ] AI agent development and orchestration
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=NapierX7&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117" alt="GitHub statistics"/>
-
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NapierX7&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117" alt="Most used languages"/>
-
-<br><br>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=NapierX7&theme=github-dark-blue&hide_border=true" alt="GitHub streak"/>
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=NapierX7&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true" alt="GitHub activity graph"/>
-
-</div>
-
----
-
-## 🌎 Let's Connect
-
-I'm open to opportunities involving:
-
-- Software Homologation
-- Software Quality Assurance
-- Business Automation
-- Systems Analysis
-- Software Development
-- Cloud Computing
-- Technology Integrations
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/victorhvnapier/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:napier.vh7@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://ndevstudio.netlify.app/">
-<img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://www.instagram.com/7napier">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-<br><br>
-
-### "Understand the problem. Evaluate the possibilities. Build the solution."
-
-**Continuous learning. Real-world impact. Technical responsibility.**
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=120&section=footer"/>
+> Understand the problem. Evaluate the solution. Validate the result.
